@@ -1,57 +1,45 @@
 {
   "schemaVersion": "major-fit-public-integrity-v1",
-  "version": "20",
+  "version": "21",
   "platform": "mobile",
   "route": "/",
   "admissionAudit": {
-    "version": "18",
-    "validationMode": "FAIL_CLOSED_CACHE_ONLY",
-    "numericAdmissionReleaseReady": false,
+    "version": "21",
+    "validationMode": "INTEGRATED_DB_OFFICIAL_50",
+    "numericAdmissionReleaseReady": true,
     "releaseReady": true,
-    "recommendationStatus": "BLOCKED",
-    "status": "UNAVAILABLE_CANONICAL",
+    "recommendationStatus": "READY",
+    "status": "RELEASE_READY",
     "upstream": {
-      "upstreamLock": {
-        "name": "upstream-bundle-lock.json",
-        "bytes": 1551,
-        "sha256": "e9b5d29e99c77b80584a49190b9b475d756b46e259f4be2efbe10b183c5b6df1"
-      },
-      "sourceCacheManifest": {
-        "name": "haneye-required-source-cache-v01.json",
-        "bytes": 6395,
-        "sha256": "41e96d4f6ecedebfb2c0401bff19c70452b009064c2771a2ec6925c9f2cff371"
-      },
-      "majorResultsFolderPolicy": {
-        "name": "major-results-folder-policy.json",
-        "bytes": 3702,
-        "sha256": "63019765351d2cbf96c17f374c6529663afb64279171537ab6f51009e6473454"
-      },
-      "revocations": {
-        "name": "revoked-releases-ver18.json",
-        "bytes": 1165,
-        "sha256": "c0becd97c252069874d89d2061ec1ff2e1214ace81709b831674d6434a110bd7"
-      }
+      "releaseManifestSha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970",
+      "officialDocumentCount": 137
     },
     "counts": {
-      "sourceRows": 0,
-      "rawCandidateRows": 0,
-      "candidateRows": 0,
-      "verifiedRows": 0,
-      "verifiedGroups": 0,
-      "quarantinedRows": 0,
-      "conflictFields": 0
+      "verifiedRows": 3229,
+      "verifiedGroups": 3229,
+      "institutionsByTrack": {
+        "교과": 27,
+        "종합": 26
+      }
     },
     "policy": {
-      "academicYear": 2026,
+      "academicYears": [
+        2026
+      ],
       "metricKind": "50%컷",
-      "status": "BLOCKED_CANONICAL_UNAVAILABLE",
+      "metricUnit": "등급",
+      "sourceMetricScales": [
+        9
+      ],
+      "displayMetricScale": 5,
+      "conversionModel": "ver.34-six-source-average-interpolation",
+      "roundOnlyAtDisplayDigits": 3,
       "requiresExactOfficialBinding": true,
-      "fallbackMetricsAllowed": false,
-      "numericAdmissionValuesDisplayed": 0
+      "fallbackMetricsAllowed": false
     }
   },
   "sourceBuild": {
-    "recommendationStatus": "BLOCKED",
+    "recommendationStatus": "READY",
     "converter": {
       "version": "34",
       "dataBytes": 19292,
@@ -68,8 +56,8 @@
     },
     "inputs": {
       "template": {
-        "bytes": 284903,
-        "sha256": "25874f5639a886d5770880b5c3d35f7fba8d44f888301effe6779eacef23dec2"
+        "bytes": 291180,
+        "sha256": "7a68e7b95cf78043462f98286c52a500ba80c9dda86784f526df2abb17f297c3"
       },
       "background": {
         "bytes": 1569437,
@@ -104,105 +92,74 @@
         "sha256": "38cde5311957b86bc3669f93e7d2566de333a90055ed6635bef60d9bf00e96f2"
       },
       "buildScript": {
-        "bytes": 29036,
-        "sha256": "9ecac103dfef4c18988b6b895d5d198905f37288da9c769160a00e7ac54446b9"
+        "bytes": 29003,
+        "sha256": "4bd8ecbde6d8934f3953831e7af61c90b9655468fbc849834323001b73a1ead2"
       },
       "admissionValidator": {
-        "bytes": 120483,
-        "sha256": "46cbebee830ae7f5d2c77cb4dccfb49d7c7ffb562909126acd83bee92ba9aa6c"
+        "bytes": 12989,
+        "sha256": "7e067ad7d2319938d9f6406f30722c5e46a0bc9619ecc1e04408a4b8449d70b0"
+      },
+      "admissionCollector": {
+        "bytes": 23236,
+        "sha256": "c3e4d74d3c39d89aa98dc59574ceab5a4396bce9942f0981ca03a675fc347c02"
       },
       "upstreamLock": {
-        "bytes": 1551,
-        "sha256": "e9b5d29e99c77b80584a49190b9b475d756b46e259f4be2efbe10b183c5b6df1"
-      },
-      "revocations": {
-        "bytes": 1165,
-        "sha256": "c0becd97c252069874d89d2061ec1ff2e1214ace81709b831674d6434a110bd7"
-      },
-      "secondaryCandidatePolicy": {
-        "bytes": 3702,
-        "sha256": "63019765351d2cbf96c17f374c6529663afb64279171537ab6f51009e6473454"
+        "bytes": 4854606,
+        "sha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970"
       },
       "sourceCacheManifest": {
         "bytes": 6395,
         "sha256": "41e96d4f6ecedebfb2c0401bff19c70452b009064c2771a2ec6925c9f2cff371"
       },
       "qaScript": {
-        "bytes": 245047,
-        "sha256": "922cddc9faf3d7baa8db1fe22dbd369968aa012562104c4b0401446ce39386ce"
+        "bytes": 234303,
+        "sha256": "4a7c046c78d394b8495d64e64808ff5aa44e18e688394b7728d911ec9fcecdb5"
       },
       "realQaScript": {
-        "bytes": 53351,
-        "sha256": "3b1748531c34f2f20c317857016a2d41c876ac82fc8334e7ed1fd690f0ff146b"
+        "bytes": 55326,
+        "sha256": "4bce1333416dcb6387158dbafea923bebd14ee44cfc1559ec323f32e1ce177ce"
       },
       "exportScript": {
-        "bytes": 25376,
-        "sha256": "60315a5337085f48ab69895e9bb2b60f9c0edc1865e975138e010cc8f8763394"
+        "bytes": 25569,
+        "sha256": "16dc1a5c3a77fe9cef463a113ef1c4a07c6e2587de451e2e8a2591c2e14b1295"
       },
       "releaseIntegrityScript": {
-        "bytes": 25131,
-        "sha256": "53d8c5d5380138325e7b8476b16e57174364360695e30fb8eb645a0d23211726"
+        "bytes": 24830,
+        "sha256": "7d8b042265bf886d8d376f2acfba975f21da7797a4488d89f53399445ec28297"
       }
     },
     "admissionValidationReceipt": {
-      "schemaVersion": "major-fit-admission-validation-receipt-v3",
-      "mode": "FAIL_CLOSED_CACHE_ONLY",
-      "status": "BLOCKED_CANONICAL_UNAVAILABLE",
+      "schemaVersion": "major-fit-admission-db-receipt-v1",
+      "mode": "INTEGRATED_DB_OFFICIAL_50",
+      "status": "RELEASE_READY",
+      "admissionAuditSha256": "783d4d7164e8a62c13208adbcc543ddee9d8b1fe711c60145876790484fc6f2d",
+      "artifacts": {
+        "verifiedOfficialData": {
+          "bytes": 4854606,
+          "sha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970"
+        },
+        "validator": {
+          "bytes": 12989,
+          "sha256": "7e067ad7d2319938d9f6406f30722c5e46a0bc9619ecc1e04408a4b8449d70b0"
+        },
+        "collector": {
+          "bytes": 23236,
+          "sha256": "c3e4d74d3c39d89aa98dc59574ceab5a4396bce9942f0981ca03a675fc347c02"
+        }
+      },
       "validation": {
-        "failClosedSemanticValidation": true,
-        "sourceCacheComplete": true,
-        "liveSourceMetadataOnly": false,
-        "canonicalEligible": 0,
-        "canonicalArtifactsRead": false,
+        "provenanceSha256": "55c667586d6e79dc55841c34c5dd7d22ed1a73c4982294870b9fd2bb3226cfac",
+        "rawRowsSha256": "7eb219a358cd1fa35cf963c290cb858ac6742699d742820ca2ec976526fbb00b",
+        "verifiedRows": 3229,
+        "canonicalEligible": 3229,
         "iCloudContentRead": false
       },
-      "controls": {
-        "admissionValidator": {
-          "bytes": 120483,
-          "sha256": "46cbebee830ae7f5d2c77cb4dccfb49d7c7ffb562909126acd83bee92ba9aa6c"
-        },
-        "upstreamLock": {
-          "bytes": 1551,
-          "sha256": "e9b5d29e99c77b80584a49190b9b475d756b46e259f4be2efbe10b183c5b6df1"
-        },
-        "revocations": {
-          "bytes": 1165,
-          "sha256": "c0becd97c252069874d89d2061ec1ff2e1214ace81709b831674d6434a110bd7"
-        },
-        "secondaryCandidatePolicy": {
-          "bytes": 3702,
-          "sha256": "63019765351d2cbf96c17f374c6529663afb64279171537ab6f51009e6473454"
-        }
-      },
-      "sourceCache": {
-        "manifest": {
-          "name": "haneye-required-source-cache-v01.json",
-          "bytes": 6395,
-          "sha256": "41e96d4f6ecedebfb2c0401bff19c70452b009064c2771a2ec6925c9f2cff371"
-        },
-        "root": {
-          "name": "haneye-required-source-cache-v01",
-          "blobCount": 15,
-          "bytes": 7282442,
-          "blobBindingSetSha256": "83fb227bee36713328810bfe52df954412f8ed76feec7e6559f70eb66cf3efb6",
-          "verifiedManifestSha256": "ba3d5d2a1cb79af63ee2a535e4e7c0edc5550f59cc017055132bb478dcc159e7",
-          "contentSetSha256": "f9bc63f6c5f183159002a3209b5dd81ed5e38b8ecd1fa31791855c097e7e33de",
-          "contentSetSha256WithoutTrailingDelimiter": "f33da3f84d6495f1d3ab41bc4ffcf55351b46276db3846e8a9bad78c88365538"
-        }
-      },
-      "lock": {
-        "schemaVersion": "major-fit-ver18-upstream-lock-v3",
-        "mode": "FAIL_CLOSED_CACHE_ONLY",
-        "status": "BLOCKED_CANONICAL_UNAVAILABLE",
-        "lockSha256": "e9b5d29e99c77b80584a49190b9b475d756b46e259f4be2efbe10b183c5b6df1"
-      },
-      "admissionAuditSha256": "c9c95c571d1e85831fd2a70d98a309d7988361f3607f1188ad6c1cc99e95eb30",
-      "receiptSha256": "f03072e5b3fd269d3a0f2fce2c271b476b16644f6ea1ec6e9eb9c7c73c83bbbe"
+      "receiptSha256": "5681d0ae3b1cadefd4e12acbde1f9be44c483a388b6266be43f4804069c69cfa"
     }
   },
   "publicArtifact": {
-    "bytes": 4697342,
-    "sha256": "9cb44d45a90ca89b2bf9c73093f50955c728fcb1b4a25b55a66d6ee84e492016"
+    "bytes": 8212943,
+    "sha256": "ac5c1803d4b7d5071e59b3d5c25ff3ef34f83741c656c869ef5f8c42974c2790"
   },
   "worker": {
     "bytes": 1133660,
