@@ -1,6 +1,6 @@
 {
   "schemaVersion": "major-fit-public-integrity-v1",
-  "version": "19",
+  "version": "20",
   "platform": "mobile",
   "route": "/",
   "admissionAudit": {
@@ -68,8 +68,8 @@
     },
     "inputs": {
       "template": {
-        "bytes": 281199,
-        "sha256": "595f68f46dcc5b84a3d4eb7e0b6d33ca3eff12e1571a8679113cd99e16abda91"
+        "bytes": 284903,
+        "sha256": "25874f5639a886d5770880b5c3d35f7fba8d44f888301effe6779eacef23dec2"
       },
       "background": {
         "bytes": 1569437,
@@ -104,8 +104,8 @@
         "sha256": "38cde5311957b86bc3669f93e7d2566de333a90055ed6635bef60d9bf00e96f2"
       },
       "buildScript": {
-        "bytes": 29024,
-        "sha256": "6f8ec227599b39d909493e29c4c2f5f158cf1adca94e8322a2fe9c149ee23d96"
+        "bytes": 29036,
+        "sha256": "9ecac103dfef4c18988b6b895d5d198905f37288da9c769160a00e7ac54446b9"
       },
       "admissionValidator": {
         "bytes": 120483,
@@ -128,20 +128,20 @@
         "sha256": "41e96d4f6ecedebfb2c0401bff19c70452b009064c2771a2ec6925c9f2cff371"
       },
       "qaScript": {
-        "bytes": 239383,
-        "sha256": "198d8c37de9fff0e664517d18c0037f4379861ac480be879478073a2a84e6f04"
+        "bytes": 245047,
+        "sha256": "922cddc9faf3d7baa8db1fe22dbd369968aa012562104c4b0401446ce39386ce"
       },
       "realQaScript": {
         "bytes": 53351,
-        "sha256": "bb8f8fbb88d56157855598f52fed74f0b88a090e80736d90b8f02e6b67cf5c35"
+        "sha256": "3b1748531c34f2f20c317857016a2d41c876ac82fc8334e7ed1fd690f0ff146b"
       },
       "exportScript": {
-        "bytes": 25301,
-        "sha256": "9782c741ab7359e04e7052eb22c1205c16996d050ef10ba6e14f535cb9edc5ef"
+        "bytes": 25376,
+        "sha256": "60315a5337085f48ab69895e9bb2b60f9c0edc1865e975138e010cc8f8763394"
       },
       "releaseIntegrityScript": {
-        "bytes": 25057,
-        "sha256": "3eda4719fe46bbe067c543a58c84accc870fd85e2366bb039594232902de4836"
+        "bytes": 25131,
+        "sha256": "53d8c5d5380138325e7b8476b16e57174364360695e30fb8eb645a0d23211726"
       }
     },
     "admissionValidationReceipt": {
@@ -201,8 +201,8 @@
     }
   },
   "publicArtifact": {
-    "bytes": 4693742,
-    "sha256": "d4ec6dfb571a655343dfccac46af58a3b46b75216560cdd2b67188bab8be22af"
+    "bytes": 4697342,
+    "sha256": "9cb44d45a90ca89b2bf9c73093f50955c728fcb1b4a25b55a66d6ee84e492016"
   },
   "worker": {
     "bytes": 1133660,
