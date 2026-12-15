@@ -1,10 +1,10 @@
 {
   "schemaVersion": "major-fit-public-integrity-v1",
-  "version": "23",
+  "version": "24",
   "platform": "mobile",
   "route": "/",
   "admissionAudit": {
-    "version": "23",
+    "version": "24",
     "validationMode": "INTEGRATED_DB_OFFICIAL_50",
     "numericAdmissionReleaseReady": true,
     "releaseReady": true,
@@ -125,8 +125,8 @@
     },
     "inputs": {
       "template": {
-        "bytes": 382735,
-        "sha256": "a2c99112c8db7535e7b9e07c9f18d137deab9dbf0dfbb26b7505029d75fde555"
+        "bytes": 398095,
+        "sha256": "dea9ea2df2447bfab9baad58370b86e003d8671fd65a6c0f623ffe722b35dd90"
       },
       "background": {
         "bytes": 1569437,
@@ -178,15 +178,15 @@
       },
       "buildScript": {
         "bytes": 16750,
-        "sha256": "1e1a50a0cdcacdc21daa8e4672c2252ce578a54786fa83bd6aa5ba0ccd734bea"
+        "sha256": "0935d15a8af6fa039932e2aa4203b8d495b26bf815b48be2c21ff473661f2f69"
       },
       "admissionValidator": {
         "bytes": 5239,
-        "sha256": "3caea3c3d8612367cd294fc61de69b804a76a327982a826ef25c9ff2c224d9ac"
+        "sha256": "dc62ec1bc89dab29b6b1735af6bd3e0d6fb7d94d015a8b8aebbf03a29b03a0bb"
       },
       "admissionBaseValidator": {
-        "bytes": 16935,
-        "sha256": "3085a2c9f8628d10ff1f97f613472811522e39953ec55801102596ab7d58fc77"
+        "bytes": 17467,
+        "sha256": "436a2223dbc84c9cff66baf2076451d97427923657497733308a8255a707d313"
       },
       "converterLoader": {
         "bytes": 11242,
@@ -201,55 +201,55 @@
         "sha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970"
       },
       "previousAdmissionView": {
-        "bytes": 8475965,
-        "sha256": "1553f335d2c7183c128826cafba9021fd0d1617344cc6b31298d856b441dfd3e"
+        "bytes": 8562469,
+        "sha256": "6030c961c14415a1be40fd4f2057c96796d69f97323296eda24694cd8e2f5e8c"
       },
       "sourceCacheManifest": {
         "bytes": 6395,
         "sha256": "41e96d4f6ecedebfb2c0401bff19c70452b009064c2771a2ec6925c9f2cff371"
       },
       "qaScript": {
-        "bytes": 239834,
-        "sha256": "2d88eb0e1f86670c9a22b58de19c065aa893f8ab77c61f3400344aac97650345"
+        "bytes": 241670,
+        "sha256": "7414fc98e5164c378e53ed1d15c20ebfff12cb8fcf46841d1f8b78ac676bffc3"
       },
       "realQaScript": {
-        "bytes": 62728,
-        "sha256": "3ad0d80b33fc5a81d4349de38841d28386697583d71a661e9ddaa93fa9321061"
+        "bytes": 62919,
+        "sha256": "4cae2a62f084b7886b9759337b0ac3f5e4cbf8c6c5a3d2871894245109f8e576"
       },
       "exportScript": {
         "bytes": 24652,
-        "sha256": "55a8d41a7d57f94dd03cba62f39e396984999a85ac1343c3567ca6bdc37f44dc"
+        "sha256": "93308d95187314b6ec6cd4cf921df6d997fa8e3b8ccb288e0a32af3e0bf8d58c"
       },
       "releaseIntegrityScript": {
         "bytes": 24607,
-        "sha256": "49fcb1f0cd39c514ace66d76793190026393e191d92fb019306370d8a8e28791"
+        "sha256": "c96fcb79d4cd4226d6ca60cc50ed9dcb4a9a15af8f665a0ad200da10d7cd471a"
       }
     },
     "admissionValidationReceipt": {
       "schemaVersion": "major-fit-admission-db-receipt-v2",
       "mode": "INTEGRATED_DB_OFFICIAL_50",
       "status": "RELEASE_READY",
-      "admissionAuditSha256": "906668bdd6fefb71f9bf15d6ae6a069f0b7dabb24a8286a0816992f3270646ea",
+      "admissionAuditSha256": "63a7e4eea78212b1dcdd33c2a839ddf926c5c6a164c249ca42d83fa0da16583c",
       "artifacts": {
         "verifiedOfficialData": {
           "bytes": 4854606,
           "sha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970"
         },
         "previousAdmissionView": {
-          "bytes": 8475965,
-          "sha256": "1553f335d2c7183c128826cafba9021fd0d1617344cc6b31298d856b441dfd3e"
+          "bytes": 8562469,
+          "sha256": "6030c961c14415a1be40fd4f2057c96796d69f97323296eda24694cd8e2f5e8c"
         },
         "validator": {
           "bytes": 5239,
-          "sha256": "3caea3c3d8612367cd294fc61de69b804a76a327982a826ef25c9ff2c224d9ac"
+          "sha256": "dc62ec1bc89dab29b6b1735af6bd3e0d6fb7d94d015a8b8aebbf03a29b03a0bb"
         },
         "collector": {
           "bytes": 23236,
           "sha256": "c3e4d74d3c39d89aa98dc59574ceab5a4396bce9942f0981ca03a675fc347c02"
         },
         "baseValidator": {
-          "bytes": 16935,
-          "sha256": "3085a2c9f8628d10ff1f97f613472811522e39953ec55801102596ab7d58fc77"
+          "bytes": 17467,
+          "sha256": "436a2223dbc84c9cff66baf2076451d97427923657497733308a8255a707d313"
         },
         "converterLoader": {
           "bytes": 11242,
@@ -266,15 +266,15 @@
         "rekeyedEquivalentRows": 62,
         "officialCampusRefinements": 2038,
         "rekeyedBindingsSha256": "4eafa770e4dc408fc3b8e519dae64832af829ba9c2ee2e2ea70c286b67243050",
-        "baseReceiptSha256": "7f2293b9989990018032effc3bc44c0a52469af6842ec4ada22b077fe701ff50",
+        "baseReceiptSha256": "d722ddde1d264c35ab901c82053e5b2261ce2750da8a05300fd33dd6d8148c33",
         "convertedRowsSha256": "4316745e440e88827ebb97c9a9f9e3df89264aaec51453b40e022ba9989ee8c8"
       },
-      "receiptSha256": "65c83039e21ae09a59f41e5c668b0a56dc7bffd7ddbb261fb3fd8cd35f34e1b0"
+      "receiptSha256": "e6b8d159bfc3cf2db3ff24b8f0187cadda8ce8b8624ed370bffd4c2f38a23ff3"
     }
   },
   "publicArtifact": {
-    "bytes": 8562431,
-    "sha256": "792ef4334de6608ce83f486564e41a2b3c77fbae2abe34bc899ab218de52446e"
+    "bytes": 8577791,
+    "sha256": "24e76459d416ebfffe4f5a82c221ad3464f3abd8288f4616aae7276727029b88"
   },
   "worker": {
     "bytes": 1133660,
