@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "major-fit-public-integrity-v1",
+  "version": "26",
+  "platform": "mobile",
+  "route": "/ver.26.html",
+  "admissionAudit": {
+    "version": "26",
+    "validationMode": "INTEGRATED_DB_OFFICIAL_50",
+    "numericAdmissionReleaseReady": true,
+    "releaseReady": true,
+    "recommendationStatus": "READY",
+    "status": "RELEASE_READY",
+    "upstream": {
+      "releaseManifestSha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970",
+      "officialDocumentCount": 137
+    },
+    "counts": {
+      "verifiedRows": 3229,
+      "verifiedGroups": 3229,
+      "institutionsByTrack": {
+        "교과": 27,
+        "종합": 26
+      }
+    },
+    "policy": {
+      "academicYears": [
+        2026
+      ],
+      "metricKind": "50%컷",
+      "metricUnit": "등급",
+      "sourceMetricScales": [
+        9
+      ],
+      "displayMetricScale": 5,
+      "roundOnlyAtDisplayDigits": 3,
+      "requiresExactOfficialBinding": true,
+      "fallbackMetricsAllowed": false,
+      "conversionModel": "ver.42-nine-source-average-interpolation",
+      "percentileModel": "ver.42-percentile-linear"
+    }
+  },
+  "sourceBuild": {
+    "recommendationStatus": "READY",
+    "converter": {
+      "version": "42",
+      "dataBytes": 25791,
+      "dataSha256": "78b7844a05f8260b969a5fc43804f415e4bc608480d63839c75fe05f1272199f",
+      "modelBytes": 22915,
+      "modelSha256": "4386d943e566fbeb7745a1b6aef8b9c8c74a1ef48fb0bfe06c78bb6677e0f905",
+      "publishedBytes": 373757,
+      "publishedSha256": "5fd6b4ad9a250758a30a138193aa2b106635591ef93d9e9c251ffb1300276402",
+      "validationBytes": 6530,
+      "validationSha256": "2335083efdfc782650f22d329b03a8664d23e573c5fd5c5d4f80387ac4292996",
+      "forwardGridChecks": 8001,
+      "inverseGridChecks": 4001,
+      "referenceChecks": {
+        "version": "ver.42",
+        "sha256": {
+          "converterPublished": "5fd6b4ad9a250758a30a138193aa2b106635591ef93d9e9c251ffb1300276402",
+          "converterValidation": "2335083efdfc782650f22d329b03a8664d23e573c5fd5c5d4f80387ac4292996",
+          "converterModel": "4386d943e566fbeb7745a1b6aef8b9c8c74a1ef48fb0bfe06c78bb6677e0f905",
+          "converterData": "78b7844a05f8260b969a5fc43804f415e4bc608480d63839c75fe05f1272199f"
+        },
+        "producerGates": {
+          "grid": true,
+          "roundedCsvBothDirections": true,
+          "sevenOtherSourcesUnchanged": true,
+          "officialSummaryDigest": true,
+          "busan28": true,
+          "percentile17": true,
+          "pcMobilePublicHash": true,
+          "publicCsv": true,
+          "localBrowser": true,
+          "publicBrowser": true,
+          "sourceReview": true,
+          "staticChecks": true
+        },
+        "categoryOrder": [
+          "percentile",
+          "daejin",
+          "busan",
+          "gyeonggi",
+          "gwangju",
+          "other",
+          "other2",
+          "other3",
+          "internal"
+        ],
+        "nineToFive": {
+          "average": {
+            "gridChecks": 8001,
+            "continuousChecks": 8754,
+            "maxGridError": 0,
+            "maxContinuousError": 2.6645352591003757e-15,
+            "knots": 252
+          },
+          "percentile": {
+            "gridChecks": 8001,
+            "continuousChecks": 8049,
+            "maxGridError": 0,
+            "maxContinuousError": 0,
+            "knots": 17
+          }
+        },
+        "fiveToNine": {
+          "average": {
+            "gridChecks": 4001,
+            "continuousChecks": 4535,
+            "maxGridError": 0,
+            "maxContinuousError": 3.552713678800501e-15,
+            "knots": 179
+          },
+          "percentile": {
+            "gridChecks": 4001,
+            "continuousChecks": 4049,
+            "maxGridError": 0,
+            "maxContinuousError": 0,
+            "knots": 17
+          }
+        }
+      },
+      "acceptanceTrackChecks": 1371,
+      "acceptanceRowsBytes": 2943,
+      "acceptanceRowsSha256": "1d9f79f424bfb06fefd0d72d415055b1eb0a37c147be7aa337835278e83ed916"
+    },
+    "inputs": {
+      "template": {
+        "bytes": 423182,
+        "sha256": "eba639978eeb4c57dea5d16f19977e3b83ecc06a1bfad0b7018f357100ea067d"
+      },
+      "background": {
+        "bytes": 1569437,
+        "sha256": "4f9298a699c8ad44f8869e6572f40971ee4c54d7c17a1597cecf6302254dc315"
+      },
+      "ryan": {
+        "bytes": 12449,
+        "sha256": "70da7dc0f4e94442349071898ba5382dd63bbeb8c6e426b61e11dad691f85d2a"
+      },
+      "converterData": {
+        "bytes": 25791,
+        "sha256": "78b7844a05f8260b969a5fc43804f415e4bc608480d63839c75fe05f1272199f"
+      },
+      "converterModel": {
+        "bytes": 22915,
+        "sha256": "4386d943e566fbeb7745a1b6aef8b9c8c74a1ef48fb0bfe06c78bb6677e0f905"
+      },
+      "converterPublished": {
+        "bytes": 373757,
+        "sha256": "5fd6b4ad9a250758a30a138193aa2b106635591ef93d9e9c251ffb1300276402"
+      },
+      "converterValidation": {
+        "bytes": 6530,
+        "sha256": "2335083efdfc782650f22d329b03a8664d23e573c5fd5c5d4f80387ac4292996"
+      },
+      "teacherData": {
+        "bytes": 19292,
+        "sha256": "bb20259fea81aead298528745f4efe18529e481cd4dc43e78d05728ff8a6bd7d"
+      },
+      "teacherModel": {
+        "bytes": 14030,
+        "sha256": "d842d917f0ea5edefb1c0483dfbef1c1b4a1ea7b05f409610ec86d45bd98ca78"
+      },
+      "university": {
+        "bytes": 456857,
+        "sha256": "b61b4646a2c0c1014e86f323b302ac5aec6e8968ea88482b9e500a579a268483"
+      },
+      "universitySupplement": {
+        "bytes": 12362,
+        "sha256": "e1b2b6ad2d4ffda7ee90dcafe0f837bf349fb3c192d63b350bf98523e8285881"
+      },
+      "pdfjs": {
+        "bytes": 377116,
+        "sha256": "978fd1b2d134a98e98966186a97777bebf87d8e770dadab1ece3687e21a5aa6c"
+      },
+      "pdfWorker": {
+        "bytes": 1133660,
+        "sha256": "38cde5311957b86bc3669f93e7d2566de333a90055ed6635bef60d9bf00e96f2"
+      },
+      "buildScript": {
+        "bytes": 16750,
+        "sha256": "cda8291ba987ef94343c9247e903a7a4d47363ae5e43a13baa0db319df3dd3e1"
+      },
+      "admissionValidator": {
+        "bytes": 5239,
+        "sha256": "349af386da89f273fe546a69936566f1cf2cee2ee27c5ecf997457e07e6e8c88"
+      },
+      "admissionBaseValidator": {
+        "bytes": 17205,
+        "sha256": "3db60261941443ff978e6c9a48598693accc6eafe213876b59222d2a0029a433"
+      },
+      "converterLoader": {
+        "bytes": 11242,
+        "sha256": "6fe141a31d93347240a7be43d1b45aa886d7942e3de55e81c6c928b576a88422"
+      },
+      "admissionCollector": {
+        "bytes": 23236,
+        "sha256": "c3e4d74d3c39d89aa98dc59574ceab5a4396bce9942f0981ca03a675fc347c02"
+      },
+      "upstreamLock": {
+        "bytes": 4854606,
+        "sha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970"
+      },
+      "previousAdmissionView": {
+        "bytes": 8585407,
+        "sha256": "ba9fd6294f1d077e0113abb8fab0b386924c4710ccc6c3f8e4581a7c4f09971a"
+      },
+      "sourceCacheManifest": {
+        "bytes": 6395,
+        "sha256": "41e96d4f6ecedebfb2c0401bff19c70452b009064c2771a2ec6925c9f2cff371"
+      },
+      "qaScript": {
+        "bytes": 242260,
+        "sha256": "daa0f3cbaa49717280fef003bf0c6fda6773893240c2db09b3cd4d63431ee159"
+      },
+      "realQaScript": {
+        "bytes": 64036,
+        "sha256": "1d5cd33c67b9ef49258b514c86a52c78d371bdb09ab7cbf64732ae0755e4a3ed"
+      },
+      "exportScript": {
+        "bytes": 24652,
+        "sha256": "610595fdeb40ebd9a9830d406d9f190b51e75d8c94a5c7009b3219395413bce0"
+      },
+      "releaseIntegrityScript": {
+        "bytes": 24607,
+        "sha256": "9672fd1fbbf57e654848daba6220a847fae820a1378e5796be196676bac66fbc"
+      }
+    },
+    "admissionValidationReceipt": {
+      "schemaVersion": "major-fit-admission-db-receipt-v2",
+      "mode": "INTEGRATED_DB_OFFICIAL_50",
+      "status": "RELEASE_READY",
+      "admissionAuditSha256": "7c163350074b40e2e270a1240979338f249217ab13fcbb3a3830a19e4c35401a",
+      "artifacts": {
+        "verifiedOfficialData": {
+          "bytes": 4854606,
+          "sha256": "7f578f9c6349e4016d5e233acf798a40758ae16e2e699875d0ecac040de62970"
+        },
+        "previousAdmissionView": {
+          "bytes": 8585407,
+          "sha256": "ba9fd6294f1d077e0113abb8fab0b386924c4710ccc6c3f8e4581a7c4f09971a"
+        },
+        "validator": {
+          "bytes": 5239,
+          "sha256": "349af386da89f273fe546a69936566f1cf2cee2ee27c5ecf997457e07e6e8c88"
+        },
+        "collector": {
+          "bytes": 23236,
+          "sha256": "c3e4d74d3c39d89aa98dc59574ceab5a4396bce9942f0981ca03a675fc347c02"
+        },
+        "baseValidator": {
+          "bytes": 17205,
+          "sha256": "3db60261941443ff978e6c9a48598693accc6eafe213876b59222d2a0029a433"
+        },
+        "converterLoader": {
+          "bytes": 11242,
+          "sha256": "6fe141a31d93347240a7be43d1b45aa886d7942e3de55e81c6c928b576a88422"
+        }
+      },
+      "validation": {
+        "provenanceSha256": "c44d478499354456019b06db6366f3b41a21c88134d38584d1e9ec583fbd5480",
+        "rawRowsSha256": "9d903cb47a6cf93a1edc25aff1070bc580d2fe9ce909c08e61226511467ab663",
+        "verifiedRows": 3229,
+        "canonicalEligible": 3229,
+        "iCloudContentRead": false,
+        "sameIdRows": 3167,
+        "rekeyedEquivalentRows": 62,
+        "officialCampusRefinements": 2038,
+        "rekeyedBindingsSha256": "4eafa770e4dc408fc3b8e519dae64832af829ba9c2ee2e2ea70c286b67243050",
+        "baseReceiptSha256": "629455c619284003d89a20b4ffda43d19eba13425de07c7bb0b24ed9e721f59f",
+        "convertedRowsSha256": "4316745e440e88827ebb97c9a9f9e3df89264aaec51453b40e022ba9989ee8c8"
+      },
+      "receiptSha256": "c1e4cd667746c6b6361252d9c9875c4010746973ab4f33fc8867b6f4090802fc"
+    }
+  },
+  "publicArtifact": {
+    "bytes": 8602889,
+    "sha256": "c6b0fc94e0cb78ed3e42bb8b61f9513f3f1b00f399dfcb5f5355d55438eb2387"
+  },
+  "worker": {
+    "bytes": 1133660,
+    "sha256": "38cde5311957b86bc3669f93e7d2566de333a90055ed6635bef60d9bf00e96f2"
+  }
+}
